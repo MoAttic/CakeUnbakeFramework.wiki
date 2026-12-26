@@ -5,7 +5,7 @@
 A tree MUST install the core with its console and each language it holds. One command takes them all.
 
 ```sh
-repo=git+https://github.com/MoAttic/CakeUnbakeFramework
+repo=git+https://github.com/MoAttic/CakeUnbake
 pip install "cakeunbake @ $repo" \
     "cakeunbake-n64 @ $repo#subdirectory=plugins/consoles/n64" \
     "cakeunbake-c @ $repo#subdirectory=plugins/languages/c" \

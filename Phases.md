@@ -1,6 +1,6 @@
 # Vertical Phases and Port Gates
 
-CakeUnbakeFramework enforces seven vertical phases (0 through 6) from binary extraction to a pure native engine. A phase closes only after every earlier phase passes.
+CakeUnbake enforces seven vertical phases (0 through 6) from binary extraction to a pure native engine. A phase closes only after every earlier phase passes.
 
 Documentation is a **continuous track from Phase 0 through every phase** under `docs/` (plain Markdown plus D2 diagrams mirrored one way to GitHub Wiki). Shim removal leans on that recorded quirk and subsystem documentation. Builds stay warm through [Build Caching](BuildCaching).
 
@@ -9,7 +9,7 @@ Documentation is a **continuous track from Phase 0 through every phase** under `
 Every port reaches all of these before Phase 3 shim removal. Phases 0 through 3 record the evidence (where each generator, timer, projection matrix, and level loader lives), and Phases 3 through 6 land the code.
 
 - **Seedable random seam:** One deterministic, seedable module owns every draw of the game random generator, so automated tests pin a seed and replay a problem spot exactly.
-- **One timing module:** One CakeUnbakeFramework module owns frame rate caps, pacing, sleeps, menu periods, and decoupled frame rate unlock for menus and gameplay, with a fake clock for tests.
+- **One timing module:** One CakeUnbake module owns frame rate caps, pacing, sleeps, menu periods, and decoupled frame rate unlock for menus and gameplay, with a fake clock for tests.
 - **Interpolation and Hor plus widescreen unlock:** Presentation interpolates camera and transform poses between fixed simulation ticks so display rate runs free of tick rate, while projection widens horizontally with output aspect (Hor plus) and custom FOV without stretching 4:3, keeping vertical view fixed and HUD/menus in a 4:3 safe area.
 - **Stabilized FPS:** A rational tick clock, smooth audio pacing, and pose interpolation, with checked in frame time floors that fail on any hitch.
 - **Stable first light (active priority in every port):** Comes strictly after Hor plus widescreen unlock and stabilized FPS. The checked in floors prove hitch free startup and steady gameplay.

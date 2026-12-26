@@ -14,7 +14,7 @@ Behavior objective unit tests with full branch coverage give the confidence to r
 
 ## 3. Clean, objective, efficient drawing code
 
-Draw both menus and game graphics with the CakeUnbakeFramework clean drawing pattern: small, objective and efficient code that reads straight through. Each draw path states its intent, takes its inputs as plain parameters, and carries no hidden console state. Document it with the docblock standard in [Javadoc Style](Javadoc-Style).
+Draw both menus and game graphics with the CakeUnbake clean drawing pattern: small, objective and efficient code that reads straight through. Each draw path states its intent, takes its inputs as plain parameters, and carries no hidden console state. Document it with the docblock standard in [Javadoc Style](Javadoc-Style).
 
 ## 4. Deterministic shader and pipeline prewarming
 

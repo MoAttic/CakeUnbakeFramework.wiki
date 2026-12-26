@@ -2,7 +2,7 @@
 
 Naive decompilations fail at opposite extremes: pasting private padded structs and `extern` declarations into every `.c` file destroys shared types, while building one monolithic `game.h` up front triggers merge conflicts and cascading rejiggling across hundreds of files whenever a field is discovered.
 
-CakeUnbakeFramework grows clean headers organically from commit 1 with zero rejiggling using four mechanical invariants.
+CakeUnbake grows clean headers organically from commit 1 with zero rejiggling using four mechanical invariants.
 
 ## 1. One Canonical Home per Binary Struct
 

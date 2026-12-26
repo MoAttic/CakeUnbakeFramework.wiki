@@ -1,6 +1,6 @@
-# CakeUnbakeFramework Documentation
+# CakeUnbake Documentation
 
-Vendor neutral reference documentation for CakeUnbakeFramework. Canonical Markdown and D2 diagrams live under `docs/` in git and mirror one way to GitHub Wiki on `main` pushes.
+Vendor neutral reference documentation for CakeUnbake. Canonical Markdown and D2 diagrams live under `docs/` in git and mirror one way to GitHub Wiki on `main` pushes.
 
 ## Two-Track Timeline
 
@@ -10,7 +10,7 @@ Every game runs across two repositories that overlap naturally: the **Decomp** r
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Artifacts/phases-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="Artifacts/phases-light.svg">
-    <img src="Artifacts/phases-light.svg" alt="CakeUnbakeFramework Two-Track Decomp and Port Timeline">
+    <img src="Artifacts/phases-light.svg" alt="CakeUnbake Two-Track Decomp and Port Timeline">
   </picture>
 </p>
 
@@ -27,10 +27,10 @@ Every game runs across two repositories that overlap naturally: the **Decomp** r
 - [Code Sourced Handbook](CodeSourcedHandbook): The inline `@behavior`, `@invariant`, `@bug`, `@hazard` and `@blob` docblock tags, the binary anatomy they generate (Header, Blobs, Artifacts, the mirrored Source tree and Findings), and the hard `cakeunbake check` gate.
 - [Release Standard](ReleaseStandard): The dual Installer plus Portable release, the Portable archive contents, the checksum, scan and attestation job, and the generic first run extraction contract behind `cakeunbake release check`.
 - [Organic Headers](OrganicHeaders): The four zero rejiggle invariants that grow clean 1 to 1 headers and canonical structs without cascading edits across matched files.
-- [Native UI and GFX](NativeUiGfx): Phase 3 and 4 rule that drawing quirks need not be preserved, tests give refactor confidence, and menus and graphics are drawn with the clean CakeUnbakeFramework drawing pattern.
-- [Standalone Decomp](StandaloneDecomp): A decomp repository builds with only its compiler toolchain and has zero hard dependency on CakeUnbakeFramework, which only produces it, checks it and generates specs.
+- [Native UI and GFX](NativeUiGfx): Phase 3 and 4 rule that drawing quirks need not be preserved, tests give refactor confidence, and menus and graphics are drawn with the clean CakeUnbake drawing pattern.
+- [Standalone Decomp](StandaloneDecomp): A decomp repository builds with only its compiler toolchain and has zero hard dependency on CakeUnbake, which only produces it, checks it and generates specs.
 - [README Generator](ReadmeGenerator): The golden decomp README format, its optional restoration block and its `[report]` keys.
 - [N64 Build Passes](N64Build): The `cakeunbake n64` subcommands, the linked ELF and link map report keys, the image name key and `blobs-decoded`.
-- [Javadoc Style](JavadocStyle): Rule `style.javadoc` for the CakeUnbakeFramework C docblock standard with `@param`, `@return` and `@note`, its budget, the strict touched function ratchet, and `cakeunbake spec` wiki page generation.
+- [Javadoc Style](JavadocStyle): Rule `style.javadoc` for the CakeUnbake C docblock standard with `@param`, `@return` and `@note`, its budget, the strict touched function ratchet, and `cakeunbake spec` wiki page generation.
 - [Vertical Phases Diagram](diagrams/phases.d2): Clean D2 source showing Phases 0 through 4 and both Port Gates.
 - [Phase 4 Waves Diagram](diagrams/phase4-waves.d2): Clean D2 source showing Pre-Wave through Wave D shim removal and permanent preservation invariants.

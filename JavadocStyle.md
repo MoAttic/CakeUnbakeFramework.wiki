@@ -1,6 +1,6 @@
 # Javadoc Style
 
-CakeUnbakeFramework documentation is a C docblock standard that supports spec generation for code. Every function definition carries a `/** ... */` docblock with `@param` and `@return` tags, plus `@note` for quirks. Rule `style.javadoc` enforces it.
+CakeUnbake documentation is a C docblock standard that supports spec generation for code. Every function definition carries a `/** ... */` docblock with `@param` and `@return` tags, plus `@note` for quirks. Rule `style.javadoc` enforces it.
 
 ## What the rule checks
 
